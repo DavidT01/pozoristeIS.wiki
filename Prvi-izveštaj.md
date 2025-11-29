@@ -1,7 +1,3 @@
-# Prvi izveštaj
-
----
-
 ### David Toholj 1013/2025
 
 Urađeno za ovaj zadatak:
