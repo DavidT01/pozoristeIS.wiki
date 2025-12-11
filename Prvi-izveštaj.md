@@ -2,7 +2,10 @@
 
 Urađeno za ovaj zadatak:
 
-- 
+- Osmišljen dijagram slučajeva upotrebe
+- Napisana specifikacija slučaja upotrebe "Kupovina karata online"
+- Napisana specifikacija slučaja upotrebe "Evidentiranje tehničkih potreba"
+- Napisana specifikacija slučaja upotrebe "Naručivanje opreme"
 
 Planirano za sledeći zadatak:
 
