@@ -35,7 +35,7 @@ Planirano za sledeći zadatak:
 
 Urađeno za ovaj zadatak:
 
- -Osmišljen dijagram slučajeva upotrebe
+- Osmišljen dijagram slučajeva upotrebe
 - Napisana specifikacija slučaja upotrebe "Kupovina karata uzivo"
 - Napisana specifikacija slučaja upotrebe "Evidentiranje prihoda"
 
