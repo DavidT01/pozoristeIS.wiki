@@ -15,7 +15,9 @@ Planirano za sledeći zadatak:
 
 Urađeno za ovaj zadatak:
 
-- 
+- Promenjen prvobitni i napravljen novi dijagram slučajeva upotrebe
+- Napisana specifikacija slučaja upotrebe "Azuriranje informacija o predstavi"
+- Napisana specifikacija slučaja upotrebe "Kreiranje predstave"
 
 Planirano za sledeći zadatak:
 
