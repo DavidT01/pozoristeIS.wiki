@@ -9,7 +9,8 @@ Urađeno za ovaj zadatak:
 
 Planirano za sledeći zadatak:
 
-- 
+- Opis preostalih slučajeva upotrebe
+- Crtanje DFD i BPMN dijagrama
 
 ### Dušan Stanković 1041/2025
 
