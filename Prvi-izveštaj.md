@@ -39,7 +39,6 @@ Urađeno za ovaj zadatak:
 - Napisana specifikacija slučaja upotrebe "Kupovina karata uzivo"
 - Napisana specifikacija slučaja upotrebe "Evidentiranje prihoda"
 
-- 
 
 Planirano za sledeći zadatak:
 
