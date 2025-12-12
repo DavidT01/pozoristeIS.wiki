@@ -42,4 +42,6 @@ Urađeno za ovaj zadatak:
 
 Planirano za sledeći zadatak:
 
-- 
+- Dodati jos slucajeva upotrebe 
+- Ubaciti sve prateće dijagrame (UML,
+DFD, BPMN)
