@@ -28,11 +28,13 @@ Planirano za sledeći zadatak:
 
 Urađeno za ovaj zadatak:
 
-- 
+- Napisana specifikacija slučaja upotrebe "Prijavljivanje novog zaposlenog"
+- Napisana specifikacija slučaja upotrebe "Zakazivanje termina"
 
 Planirano za sledeći zadatak:
 
-- 
+- Opis preostalih slučajeva upotrebe
+- Crtanje DFD i BPMN dijagrama
 
 ### Irina Marko 1134/2025
 
