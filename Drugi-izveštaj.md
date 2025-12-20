@@ -2,7 +2,13 @@
 
 Urađeno za ovaj zadatak:
 
-- 
+- Dorađen dijagram slučajeva upotrebe
+- Dorađeni slučajevi upotrebe "Evidentiranje tehničkih potreba", "Kupovina karata online" i "Naručivanje opreme"
+- Urađen slučaj upotrebe "Upravljanje finansijama"
+- Napravljen dijagram sekvence za slučaj upotrebe "Upravljanje finansijama"
+- Napravljen dijagram aktivnosti za slučaj upotrebe "Evidentiranje tehničkih potreba"
+- Napravljen BPMN dijagram saradnje za slučaj upotrebe "Kupovina karata online"
+- Napravljen dijagram stanja za narudžbenicu u slučaju upotrebe "Naručivanje opreme"
 
 Planirano za sledeći zadatak:
 
