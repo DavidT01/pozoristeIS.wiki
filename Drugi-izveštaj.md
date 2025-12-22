@@ -38,7 +38,10 @@ Planirano za sledeći zadatak:
 
 Urađeno za ovaj zadatak:
 
-- 
+- Izmenjen dijagram slucaja upotrebe "Kupovina karata uzivo" 
+- Dodat BPMN dijagram "Kupovina karata uzivo" 
+- Dodat BPMN dijagram audicija
+- Izmenjen BPMN dijagram "Kupovina karata uzivo" 
 
 Planirano za sledeći zadatak:
 
