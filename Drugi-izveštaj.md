@@ -42,6 +42,7 @@ Urađeno za ovaj zadatak:
 - Dodat BPMN dijagram "Kupovina karata uzivo" 
 - Dodat BPMN dijagram audicija
 - Izmenjen BPMN dijagram "Kupovina karata uzivo" 
+- Napravljen dijagram aktivnosti za slucaj upotrebe "audicija"
 
 Planirano za sledeći zadatak:
 
