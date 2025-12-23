@@ -48,3 +48,5 @@ Urađeno za ovaj zadatak:
 Planirano za sledeći zadatak:
 
 - ER dijagram
+- dijagram tabela ili dijagram klasa podataka
+- Popraviti sintakse greske
