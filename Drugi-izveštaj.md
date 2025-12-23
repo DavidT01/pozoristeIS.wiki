@@ -44,6 +44,7 @@ Urađeno za ovaj zadatak:
 - Izmenjen BPMN dijagram "Kupovina karata uzivo" 
 - Napravljen dijagram aktivnosti za slucaj upotrebe "audicija"
 - Napravljen dijagram sekvence za slucaj upotrebe "kupovina_karata_uzivo"
+- Napravljen DFD 0. nivo
 
 Planirano za sledeći zadatak:
 
