@@ -12,7 +12,8 @@ Urađeno za ovaj zadatak:
 
 Planirano za sledeći zadatak:
 
-- 
+- Projektovanje baze (ER/dijagram klasa)
+- Eventualne ispravke urađenih dijagrama
 
 ### Dušan Stanković 1041/2025
 
