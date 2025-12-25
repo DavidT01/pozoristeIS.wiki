@@ -29,11 +29,14 @@ Planirano za sledeći zadatak:
 
 Urađeno za ovaj zadatak:
 
-- 
+- Napravljen dijagram sekvence za slučaj upotrebe "Unos novog zaposlenog"
+- Napravljen dijagram aktivnosti za slučaj upotrebe "Unos novog zaposlenog"
+- Napravljen BPMN dijagram saradnje za slučaj upotrebe "Kupovina karata online"
+
 
 Planirano za sledeći zadatak:
-
-- 
+- Dijagrami za slucaj upotrebe "Zakazivanje termina"
+- Projektovanje baze (ER/dijagram klasa)
 
 ### Irina Marko 1134/2025
 
