@@ -18,12 +18,16 @@ Planirano za sledeći zadatak:
 ### Dušan Stanković 1041/2025
 
 Urađeno za ovaj zadatak:
-
-- 
+- Dodat slucaj upotrebe za popravku pozorista 
+- Napravljen slucaj upotrebe za popravku pozorista
+- Napravljen dijagram sekvenci za popravku pozorista
+- Napravljen dijagram aktivnosti za popravku pozorista
+- Napravljen BPMN za popravku pozorista
 
 Planirano za sledeći zadatak:
 
-- 
+- Projektovanje baze (ER/dijagram klasa)
+- Ostali BPMN i UML dijagrami 
 
 ### Mateja Stojanović 1107/2025
 
@@ -32,7 +36,6 @@ Urađeno za ovaj zadatak:
 - Napravljen dijagram sekvence za slučaj upotrebe "Unos novog zaposlenog"
 - Napravljen dijagram aktivnosti za slučaj upotrebe "Unos novog zaposlenog"
 - Napravljen BPMN dijagram saradnje za slučaj upotrebe "Kupovina karata online"
-
 
 Planirano za sledeći zadatak:
 - Dijagrami za slucaj upotrebe "Zakazivanje termina"
