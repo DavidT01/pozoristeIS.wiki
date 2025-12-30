@@ -2,11 +2,12 @@
 
 Urađeno za ovaj zadatak:
 
-- 
+- Dijagram klasa za bazu podataka
 
 Planirano za sledeći zadatak:
 
-- 
+- Opis aktera sistema
+- Opis arhitekture sistema
 
 ### Dušan Stanković 1041/2025
 
