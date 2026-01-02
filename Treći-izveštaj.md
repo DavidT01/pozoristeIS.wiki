@@ -33,9 +33,9 @@ Planirano za sledeći zadatak:
 
 Urađeno za ovaj zadatak:
 
-- 
-
+- Dijagram klasa za bazu podataka
 
 Planirano za sledeći zadatak:
 
-- 
+- Opis aktera sistema
+- Opis arhitekture sistema
