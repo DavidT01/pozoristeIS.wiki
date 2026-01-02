@@ -34,6 +34,7 @@ Planirano za sledeći zadatak:
 Urađeno za ovaj zadatak:
 
 - Dijagram klasa za bazu podataka
+- Sredjivanje DFD dijagrama
 
 Planirano za sledeći zadatak:
 
