@@ -22,7 +22,8 @@ Urađeno za ovaj zadatak:
 
 Planirano za sledeći zadatak:
 
-- 
+- Opis preostalih slucajeva
+- UML i BPMN dijagrami
 
 ### Mateja Stojanović 1107/2025
 
