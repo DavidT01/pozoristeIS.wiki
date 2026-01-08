@@ -2,7 +2,7 @@
 
 Urađeno za ovaj zadatak:
 
-- 
+- Napisan uvod, opis aktera i (do sad) korišćenih alata
 
 Planirano za sledeći zadatak:
 
