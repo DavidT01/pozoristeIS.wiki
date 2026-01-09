@@ -6,7 +6,7 @@ Urađeno za ovaj zadatak:
 
 Planirano za sledeći zadatak:
 
-- 
+- Skica interfejsa za kupovinu karata online.
 
 ### Dušan Stanković 1041/2025
 
