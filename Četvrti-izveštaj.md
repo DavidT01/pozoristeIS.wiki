@@ -32,8 +32,9 @@ Planirano za sledeći zadatak:
 
 Urađeno za ovaj zadatak:
 
-- 
+- DFD sredjen
+- pregled arhitekture
 
 Planirano za sledeći zadatak:
 
-- 
+- Skice za intefejs
