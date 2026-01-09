@@ -13,11 +13,11 @@ Planirano za sledeći zadatak:
 
 Urađeno za ovaj zadatak:
 
-- 
+- Dodati uml dijagrami za kreiranje predstave 
 
 Planirano za sledeći zadatak:
 
-- 
+- Kreiranje arhitekture sistema
 
 ### Mateja Stojanović 1107/2025
 
