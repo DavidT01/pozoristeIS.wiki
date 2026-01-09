@@ -12,11 +12,11 @@ Planirano za sledeći zadatak:
 
 Urađeno za ovaj zadatak:
 
-- 
+- Napravljena arhitektura sistema
 
 Planirano za sledeći zadatak:
 
-- 
+- Skice interfejsa
 
 ### Mateja Stojanović 1107/2025
 
