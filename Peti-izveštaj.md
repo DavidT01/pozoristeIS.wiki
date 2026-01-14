@@ -32,7 +32,7 @@ Planirano za sledeći zadatak:
 
 Urađeno za ovaj zadatak:
 
-- 
+- Implementirana administracija i logovanje intefejsa
 
 Planirano za sledeći zadatak:
 
