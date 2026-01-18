@@ -32,8 +32,9 @@ Planirano za sledeći zadatak:
 
 Urađeno za ovaj zadatak:
 
-- Implementirana administracija i logovanje intefejsa
+- Napravila intefejs za veb stranicu za zaposlene i funkcije po njihovim slucajecvima upotrebe(admin,reditelj,glumac,tehnicko osoblje)
+
 
 Planirano za sledeći zadatak:
 
-- 
+- Prototip za audiciju,finansije ...
