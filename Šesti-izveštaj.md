@@ -2,11 +2,7 @@
 
 Urađeno za ovaj zadatak:
 
-- 
-
-Planirano za sledeći zadatak:
-
-- 
+- Prototip za kupovinu karata online
 
 ### Dušan Stanković 1041/2025
 
@@ -14,17 +10,8 @@ Urađeno za ovaj zadatak:
 
 - 
 
-Planirano za sledeći zadatak:
-
-- 
-
 ### Irina Marko 1134/2025
 
 Urađeno za ovaj zadatak:
-
-- 
-
-
-Planirano za sledeći zadatak:
 
 - 
