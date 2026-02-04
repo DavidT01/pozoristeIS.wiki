@@ -3,6 +3,7 @@
 Urađeno za ovaj zadatak:
 
 - Prototip za kupovinu karata online
+- Zakljucak
 
 ### Dušan Stanković 1041/2025
 
