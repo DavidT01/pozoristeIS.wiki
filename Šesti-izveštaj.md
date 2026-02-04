@@ -14,6 +14,6 @@ Urađeno za ovaj zadatak:
 
 Urađeno za ovaj zadatak:
 
--Ispravñjanje gresaka za glavni pdf
+- Ispravñjanje gresaka za glavni pdf
 - Prototip
 - Zakljucak
